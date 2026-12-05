@@ -295,3 +295,85 @@ main{
         font-size: 13px;
     }
 }
+/* Header - Desktop */
+.site-header {
+    width: 100%;
+    min-height: 80px;
+    height: auto;
+    padding: 10px 30px;
+    background-color: #181818;
+    border-bottom: 2px solid #65b30c;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-name {
+    color: #ff8b13;
+    font-size: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+    margin: 0;
+}
+
+.menu-logo {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.main-menu {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.main-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Header - Mobile */
+@media (max-width: 600px) {
+    .site-header {
+        width: 100%;
+        padding: 15px 10px;
+        flex-direction: column;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .logo-menu {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .brand-name {
+        font-size: 18px;
+    }
+
+    .menu-logo {
+        width: 45px;
+        height: 45px;
+    }
+
+    .main-menu {
+        width: 100%;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .main-menu a {
+        font-size: 13px;
+    }
+}
