@@ -57,7 +57,7 @@ html, body {
 .site-header {
     background-color: #181818;
     padding: 20px 40px;
-
+width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
