@@ -1,12 +1,136 @@
+
+/* =====================================
+   1. GENERAL SETTINGS
+===================================== */
+
 * {
     box-sizing: border-box;
 }
-html, body {
+
+html {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
     margin: 0;
     padding: 0;
     background-color: #111111;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
 }
+
+img {
+    max-width: 100%;
+}
+
+
+/* =====================================
+   2. HEADER
+===================================== */
+
+.site-header {
+    width: 100%;
+    min-height: 80px;
+    height: auto;
+    padding: 10px 30px;
+
+    background-color: #181818;
+    border-bottom: 2px solid #65b30c;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.brand-name {
+    color: #ff8b13;
+    font-size: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+    margin: 0;
+}
+
+.menu-logo {
+    display: block;
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.main-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.main-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.2s ease;
+}
+
+.main-menu a:hover {
+    color: #ff8b13;
+}
+
+
+/* =====================================
+   3. ANIMATED BANNER
+===================================== */
+
+.banner-container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.bar-img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-bottom: 2px solid #65b30c;
+}
+
+
+/* =====================================
+   4. MAIN CONTENT
+===================================== */
+
+main {
+    width: 100%;
+    max-width: 100%;
+    background-color: #181818;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+
+/* =====================================
+   5. GAMES SECTION
+===================================== */
+
 .games-section {
+    width: 100%;
     background-color: #181818;
     padding: 40px;
 }
@@ -18,20 +142,26 @@ html, body {
 }
 
 .game-container {
+    width: 100%;
     display: flex;
     flex-wrap: wrap;
     gap: 25px;
 }
 
 .game-card {
-    width: 280px;
+    flex: 1 1 260px;
+    max-width: 350px;
+    min-width: 0;
+
     background-color: #252525;
     padding: 15px;
     border-radius: 12px;
 }
 
 .game-card img {
+    display: block;
     width: 100%;
+    height: auto;
     border-radius: 8px;
 }
 
@@ -41,6 +171,7 @@ html, body {
 
 .game-card p {
     color: white;
+    line-height: 1.6;
 }
 
 .game-card a {
@@ -51,118 +182,81 @@ html, body {
     display: inline-block;
     border-radius: 6px;
 }
-.logo{
-    position-area: top;
-}
-.site-header {
+
+
+/* =====================================
+   6. ABOUT SECTION
+===================================== */
+
+.about-me {
+    width: 100%;
+    min-height: 60px;
+    height: auto;
+
     background-color: #181818;
-    padding: 20px 40px;
-width: 100%;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
+
+    padding: 20px;
 }
 
-.logo {
-    color: #ff8b13;
-    font-size: 24px;
-    font-weight: bold;
-}
-
-.main-menu {
-    display: flex;
-    gap: 30px;
-}
-
-.main-menu a {
+.about-me h2 {
     color: white;
-    text-decoration: none;
-    font-size: 16px;
-}
-
-.main-menu a:hover {
-    color: #ff8b13;
+    padding: 10px;
 }
 
 
-.menu-logo{
-    weidth: 60px;
-    height: 60px;
-    object-fit: contain
-}
-.site-header {
-    height: 80px;
-    display: flex;
-    align-items: center;
-    padding: 0 30px;
-}
-.logo-menu {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
+/* =====================================
+   7. REVIEW PAGES
+===================================== */
+
+.review-page {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    overflow-wrap: break-word;
 }
 
-.brand-name {
-    color: #ff8b13;
-    font-size: 20px;
-    margin-top: 15px;
-}
-
-.menu-logo {
-    width: 60px;
-    height: 60px;
-    object-fit: contain;
-    flex-shrink: 0;
-}
-.site-header {
-    border-bottom: 2px solid #65b30c;
-}
-.about-me{
-    background-color: #181818;
-    height: 60px;
-    
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20 px
-    ;
-}
-.about-me h2{
-    color: white;
-    padding: 30px;
-}
-main{
-
-        background-color: #181818;
-        min-height: 100vh;
-        padding: 20px;
-    }
-.review-page h2{
-    color: white;
-}
-.review-page p{
-    color: white;
-}
-.review-page h1{
+.review-page h1 {
     color: #65b30c;
 }
+
+.review-page h2 {
+    color: white;
+}
+
+.review-page p {
+    color: white;
+    line-height: 1.8;
+}
+
 .img-reviwe {
+    display: block;
     width: 100%;
     max-width: 750px;
     height: auto;
-    display: block;
     margin: 30px auto;
     border-radius: 12px;
 }
+
+
+/* =====================================
+   8. PROS AND CONS
+===================================== */
+
 .pros-cons {
     display: flex;
+    flex-wrap: wrap;
     gap: 20px;
     margin-top: 40px;
 }
 
 .strengths,
 .weaknesses {
-    flex: 1;
+    flex: 1 1 250px;
+    min-width: 0;
     padding: 20px;
     border-radius: 12px;
     background-color: #252525;
@@ -181,7 +275,14 @@ main{
     margin-bottom: 12px;
     line-height: 1.7;
 }
+
+
+/* =====================================
+   9. FOOTER
+===================================== */
+
 .site-footer {
+    width: 100%;
     background-color: #111;
     color: white;
     padding: 40px;
@@ -221,145 +322,70 @@ main{
     width: 100%;
     border-top: 1px solid #383838;
     padding-top: 20px;
+
     display: flex;
     justify-content: space-between;
+
     color: #888;
     font-size: 13px;
 }
 
-@media (max-width: 600px) {
-    .site-footer {
-        flex-direction: column;
-        padding: 25px;
-    }
 
-    .footer-bottom {
-        flex-direction: column;
-        gap: 8px;
-    }
-}
+/* =====================================
+   10. TABLET
+===================================== */
 
-  .bar-img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-bottom: 2px solid #65b30c;
-}
-}
-
-@media (max-width: 600px) {
+@media (max-width: 900px) {
 
     .site-header {
-        width: 100%;
-        height: auto;
-        min-height: unset;
-        padding: 15px 10px;
-        display: flex;
-        flex-direction: column;
+        flex-wrap: wrap;
         justify-content: center;
-        align-items: center;
-        gap: 18px;
-    }
-
-    .logo-menu {
-        width: 100%;
-        display: flex;
-        flex-direction: row;
-        justify-content: center;
-        align-items: center;
-        gap: 10px;
-    }
-
-    .brand-name {
-        font-size: 19px;
-        margin: 0;
-        white-space: nowrap;
-    }
-
-    .menu-logo {
-        width: 45px;
-        height: 45px;
-        flex-shrink: 0;
     }
 
     .main-menu {
-        width: 100%;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 15px;
+        gap: 20px;
     }
 
-    .main-menu a {
-        font-size: 13px;
+    .games-section {
+        padding: 30px 20px;
     }
-}
-/* Header - Desktop */
-.site-header {
-    width: 100%;
-    min-height: 80px;
-    height: auto;
-    padding: 10px 30px;
-    background-color: #181818;
-    border-bottom: 2px solid #65b30c;
 
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
 }
 
-.logo-menu {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
 
-.brand-name {
-    color: #ff8b13;
-    font-size: 20px;
-    font-weight: bold;
-    white-space: nowrap;
-    margin: 0;
-}
+/* =====================================
+   11. MOBILE
+===================================== */
 
-.menu-logo {
-    width: 60px;
-    height: 60px;
-    object-fit: contain;
-    flex-shrink: 0;
-}
-
-.main-menu {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 30px;
-}
-
-.main-menu a {
-    color: white;
-    text-decoration: none;
-    font-size: 16px;
-}
-
-/* Header - Mobile */
 @media (max-width: 600px) {
+
+    /* Header */
+
     .site-header {
         width: 100%;
+        min-height: unset;
+        height: auto;
+
         padding: 15px 10px;
+
+        display: flex;
         flex-direction: column;
         justify-content: center;
+        align-items: center;
+
         gap: 15px;
     }
 
     .logo-menu {
-        justify-content: center;
         width: 100%;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
     }
 
     .brand-name {
         font-size: 18px;
+        margin: 0;
     }
 
     .menu-logo {
@@ -370,10 +396,126 @@ main{
     .main-menu {
         width: 100%;
         justify-content: center;
+        flex-wrap: wrap;
         gap: 12px;
     }
 
     .main-menu a {
         font-size: 13px;
     }
+
+
+    /* Banner */
+
+    .banner-container {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .bar-img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* Main */
+
+    main {
+        width: 100%;
+        padding: 10px;
+    }
+
+
+    /* Games */
+
+    .games-section {
+        width: 100%;
+        padding: 20px 10px;
+    }
+
+    .games-section h2 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .game-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .game-card {
+        width: 100%;
+        max-width: 400px;
+        flex: none;
+    }
+
+
+    /* About */
+
+    .about-me {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .about-me h2 {
+        font-size: 20px;
+        padding: 5px;
+    }
+
+
+    /* Review */
+
+    .review-page {
+        width: 100%;
+        padding: 5px;
+    }
+
+    .review-page h1 {
+        font-size: 25px;
+    }
+
+    .review-page h2 {
+        font-size: 21px;
+    }
+
+    .review-page p {
+        font-size: 15px;
+    }
+
+    .img-reviwe {
+        width: 100%;
+        margin: 20px auto;
+    }
+
+
+    /* Pros and Cons */
+
+    .pros-cons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .strengths,
+    .weaknesses {
+        width: 100%;
+        flex: none;
+    }
+
+
+    /* Footer */
+
+    .site-footer {
+        width: 100%;
+        flex-direction: column;
+        padding: 25px 20px;
+        gap: 25px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 8px;
+    }
+
 }
