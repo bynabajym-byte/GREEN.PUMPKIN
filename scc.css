@@ -1,4 +1,6 @@
-
+* {
+    box-sizing: border-box;
+}
 .games-section {
     background-color: #181818;
     padding: 40px;
